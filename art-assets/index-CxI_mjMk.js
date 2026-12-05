@@ -796,6 +796,27 @@ ${S}`}class M extends Error{constructor({message:e,code:r,cause:s,name:i}){var n
           `}).join("")}
       </div>
 
+      <!-- WhatsApp Lead System -->
+      <div id="whatsapp-system" style="margin-bottom:44px;">
+        <span class="section-kicker">${e?"نظام الواتساب":"WHATSAPP SYSTEM"}</span>
+        <h2 class="section-title" style="margin-bottom:18px;">${e?"نظام واتساب يرد على عملائك ويرتّب طلباتهم":"A WhatsApp system that answers your customers and organizes their requests"}</h2>
+        <div class="offer-card offer-featured">
+          <ul class="offer-list">
+            ${(e?["يرد فورًا على واتساب شركتك","يسجّل كل طلب","يسلّمه لمستشارك مرتب"]:["Replies instantly on your company's WhatsApp","Logs every request","Hands it to your advisor, organized"]).map(x=>`<li><span>•</span><span>${x}</span></li>`).join("")}
+          </ul>
+          <div class="offer-price" style="margin-top:14px;">${e?"15,000 ج.م":"EGP 15,000"}</div>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 6px;">${e?"تأسيس لمرة واحدة.":"One-time setup."}</p>
+          <p style="font-size:0.82rem;color:var(--muted);margin:0 0 6px;">${e?"ده أصغر نظام بنسلّمه. النظام الكامل (كتالوج، محتوى، ومساعد مدرّب على أسعارك) هو الدرجة 2 فوق (40,000 ج.م).":"This is the smallest system we deliver. The full system (catalog, content, and an assistant trained on your prices) is Step 2 above (EGP 40,000)."}</p>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 6px;">${e?"صيانة اختيارية 2,000 ج.م شهريًا، من الشهر التاني.":"Optional maintenance EGP 2,000 per month, from month 2."}</p>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 14px;">${e?"مدة التسليم: 10 أيام.":"Delivery: 10 days."}</p>
+          <div style="margin-top:auto;display:flex;flex-direction:column;gap:8px;">
+            <a href="/whatsapp-lead-bot/" target="_blank" rel="noopener" class="pill-btn active" style="width:100%;justify-content:center;">${e?"جرّب الديمو ←":"Try the demo ->"}</a>
+            <p style="font-size:0.82rem;color:var(--muted);margin:0;">${e?"محاكاة تفاعلية، مش رقم واتساب حقيقي.":"Interactive simulation, not a real WhatsApp number."}</p>
+            <p style="font-size:0.82rem;color:var(--muted);margin:0;">${e?"الردود قواعد مكتوبة بصوت شركتك، مش نموذج لغوي.":"Replies are written rules in your company's voice, not a language model."}</p>
+          </div>
+        </div>
+      </div>
+
       <!-- 6-Phase ABTI Execution Framework -->
       <div style="margin-bottom:44px;">
         <span class="section-kicker">${e?"المنهجية الهندسية (6 مراحل)":"6-PHASE EXECUTION METHODOLOGY"}</span>
