@@ -1,10 +1,16 @@
 (function(){
-  if(document.getElementById('art-videos-link'))return;
-  var s=document.createElement('style');
-  s.textContent='#art-videos-link{position:fixed;z-index:50;inset-inline-start:14px;bottom:84px;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#F2F2F2;color:#0B0B0B;font:600 14px "IBM Plex Sans Arabic",Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.45)}#art-videos-link:hover{background:#fff}@media(min-width:900px){#art-videos-link{bottom:20px}}';
-  document.head.appendChild(s);
-  var a=document.createElement('a');
-  a.id='art-videos-link';a.href='/videos/';a.setAttribute('aria-label','مكتبة فيديوهات Artelligence');
-  a.innerHTML='<span aria-hidden="true">&#9654;</span><span>مكتبة الفيديوهات</span>';
-  document.body.appendChild(a);
+  var ID='art-videos-card';
+  var st=document.createElement('style');
+  st.textContent='#'+ID+'{display:block;margin-top:14px;max-width:100%}#'+ID+' .vc-row{display:flex;align-items:center;gap:10px;margin-bottom:4px}#'+ID+' .vc-play{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--border,#333);font-size:11px}#'+ID+' .vc-meta{font-size:.82rem;color:var(--muted,#9a9a9a)}';
+  document.head.appendChild(st);
+  var el=document.createElement('a');
+  el.id=ID;el.href='/videos/';el.className='audience-card';
+  el.innerHTML='<div class="vc-row"><span class="vc-play" aria-hidden="true">&#9654;</span><div class="collection-meta">مكتبة الفيديوهات</div></div><h3>فيديوهات Artelligence</h3><p class="vc-meta">٢١ موضوع · ٤١ فيديو</p>';
+  function ensure(){
+    var fb=document.querySelector('.hero .filter-bar');
+    if(!fb){ if(el.isConnected) el.remove(); return; }
+    if(fb.nextElementSibling!==el) fb.after(el);
+  }
+  ensure();
+  new MutationObserver(ensure).observe(document.body,{childList:true,subtree:true});
 })();
