@@ -691,13 +691,13 @@ ${S}`}class M extends Error{constructor({message:e,code:r,cause:s,name:i}){var n
 
           <!-- 3.5 Nafees -->
           <article class="case-card">
-            ${a[0]?`<div class="case-cover"><img src="${((c=a[0].image_urls)==null?void 0:c["1200"])||((d=a[0].image_urls)==null?void 0:d["480"])||""}" alt="${r?`تغليف وهوية ${P("Nafees")}`:"Nafees packaging and identity"}" width="1200" height="675" loading="lazy" /></div>`:""}
+            ${a[0]?`<div class="case-cover"><img src="${((c=a[0].image_urls)==null?void 0:c["1200"])||((d=a[0].image_urls)==null?void 0:d["480"])||""}" alt="${r?`تغليف وهوية ${P("NAFIS")}`:"NAFIS packaging and identity"}" width="1200" height="675" loading="lazy" /></div>`:""}
             <div class="case-body">
               <div class="proof-card-top">
                 <span class="proof-badge proof-badge-studio">${s.studio}</span>
                 <span class="collection-meta">${r?"أزياء رجالية فاخرة":"Quiet-Luxury Menswear"}</span>
               </div>
-              <h3 class="proof-card-title">${r?P("Nafees"):"Nafees"}</h3>
+              <h3 class="proof-card-title">${r?P("NAFIS"):"NAFIS"}</h3>
               <div class="case-pso">
                 <div><strong>${i.problem}</strong> ${r?"تحويل علامة أزياء رجالية هادئة الفخامة إلى تجربة فتح عبوة ملموسة وحضور رقمي متطابق.":"Turn quiet-luxury menswear into a physical unboxing ritual and a matching digital presence."}</div>
                 <div><strong>${i.built}</strong> ${r?"منظومة تغليف كاملة، وأكياس تسوق بمقاسات متعددة، ونظام تغليف هدايا، وبطاقة كبار الشخصيات، وكتالوج، وترويسات بريدية، وقوالب تواصل اجتماعي.":"Full packaging hierarchy, shopping bags in multiple sizes, gift-wrap system, VIP card, lookbook, catalog spreads, email headers, and social templates."}</div>
@@ -1129,9 +1129,9 @@ ${S}`}class M extends Error{constructor({message:e,code:r,cause:s,name:i}){var n
         </a>
       `).join("")}
     </nav>
-  `}function oi(){return`
+  `}function oi(w){return`
     <div class="filter-bar">
-      ${["all","camera","ai","design"].map(t=>`
+      ${["all","camera","ai","design"].filter(t=>!w||t==="all"||w.some(o=>o.origin===t)).map(t=>`
         <button class="pill-btn ${g.origin===t?"active":""}" data-origin="${t}" type="button">${C(t)}</button>
       `).join("")}
     </div>
@@ -1152,7 +1152,7 @@ ${S}`}class M extends Error{constructor({message:e,code:r,cause:s,name:i}){var n
         <img
           src="${R(r)}"
           ${s?`srcset="${R(s)}" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 25vw"`:""}
-          alt=""
+          alt="${t.slug&&t.slug.startsWith("nafees-")?R(e):""}"
           loading="lazy"
           decoding="async"
           width="${t.width||480}"
@@ -1489,7 +1489,7 @@ ${S}`}class M extends Error{constructor({message:e,code:r,cause:s,name:i}){var n
             </button>
           `).join("")}
         </div>
-      `:oi()}
+      `:oi(t==="nafees"?g.works.filter(o=>o.collection_id===r.id):void 0)}
 
       <div class="masonry-grid">
         ${s.length?s.map(li).join(""):`<p style="color:var(--muted)">${C("noWorks")}</p>`}
