@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/dna/tokens.css">
+<link rel="stylesheet" href="/art-assets/index-vfcb3M4J.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0B0B0B;color:#F2F2F2;font-family:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif;line-height:1.6}
@@ -27,15 +28,49 @@ video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px;object-fit
 .tag.long{border-color:#777;color:#fff}
 footer{padding-top:20px;padding-bottom:40px;color:#7a7a7a;font-size:.8rem;letter-spacing:.2em;text-align:center}
 a.back{color:#d0d0d0}
+header.site-header{max-width:none;margin:0;padding:0}
+header.site-header .brand{letter-spacing:0;font-size:1.05rem;color:inherit}
+.site-footer{max-width:none;margin:0;padding:32px 0;letter-spacing:0;font-size:.84rem;text-align:start}
+.page-intro{max-width:1100px;margin:0 auto;padding:26px 20px 0}
+.page-intro h1{font-size:clamp(1.6rem,4.4vw,2.4rem)}
+@media (max-width:960px){header.site-header .header-inner{flex-wrap:wrap;height:auto;padding:10px 0;gap:8px}header.site-header .nav-links{display:flex;flex-wrap:wrap;gap:12px;width:100%;justify-content:flex-end;order:3}header.site-header .nav-link{font-size:.86rem}header.site-header .hide-xs{display:none}header.site-header .more-menu-list{inset-inline-start:auto;inset-inline-end:0}}
 </style>
 </head>
 <body>
-<header>
-<a class="brand" href="/">ARTELLIGENCE</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand">
+      <span class="brand-mark"><img src="/dna/logos/Artelligence_04_Symbol.svg" alt="" /></span>
+      <span>Artelligence</span>
+      <span class="brand-name">· أحمد عصام رمضان</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/" class="nav-link">الرئيسية</a>
+      <a href="/solutions" class="nav-link">الحلول</a>
+      <a href="/proof" class="nav-link">الأدلة</a>
+      <a href="/archive" class="nav-link">المتحف</a>
+      <a href="/lab" class="nav-link">المختبر</a>
+      <details class="more-menu">
+        <summary class="nav-link">المزيد <span class="more-caret" aria-hidden="true">⌄</span></summary>
+        <div class="more-menu-list">
+          <a href="/mind">طريقة تفكيري</a>
+          <a href="/academy">التطبيقات والأكاديمية</a>
+          <a href="/videos/">مكتبة الفيديوهات</a>
+          <a href="/contact">تواصل</a>
+        </div>
+      </details>
+    </nav>
+    <div class="header-actions">
+      <a href="/en/" class="pill-btn">English</a>
+      <a href="https://wa.me/201501656010?text=Hi%20Ahmed%2C%20I%27d%20like%20a%20free%202-min%20teardown%20for%3A%20" target="_blank" rel="noopener" class="pill-btn active hide-xs">اطلب تشريح دقيقتين</a>
+    </div>
+  </div>
+</header>
+<div class="page-intro">
 <h1>مكتبة الفيديوهات</h1>
 <p class="lead">شغل يومي متلخبط يتحوّل لنظام بسيط يشتغل لوحده. كل موضوع في نسخة طويلة وأخرى قصيرة، مناسبة للموبايل.</p>
 <p class="count">21 موضوع · 41 فيديو · <a class="back" href="/">الرجوع للموقع</a></p>
-</header>
+</div>
 <main><div class="grid">
 <article class="card"><h2>عيّنة أتمتة</h2><div class="pair"><div class="v"><video controls preload="none" playsinline poster="/videos/Automation_Sample-long.jpg" src="/videos/Automation_Sample-long.mp4" aria-label="عيّنة أتمتة - النسخة الطويلة · ~90 ث"></video><span class="tag long">النسخة الطويلة · ~90 ث</span></div></div></article>
 <article class="card"><h2>ربط الإعلانات بالمبيعات</h2><div class="pair"><div class="v"><video controls preload="none" playsinline poster="/videos/ad_attribution-long.jpg" src="/videos/ad_attribution-long.mp4" aria-label="ربط الإعلانات بالمبيعات - النسخة الطويلة · ~90 ث"></video><span class="tag long">النسخة الطويلة · ~90 ث</span></div><div class="v"><video controls preload="none" playsinline poster="/videos/ad_attribution-short.jpg" src="/videos/ad_attribution-short.mp4" aria-label="ربط الإعلانات بالمبيعات - النسخة القصيرة · ~40 ث"></video><span class="tag short">النسخة القصيرة · ~40 ث</span></div></div></article>
@@ -59,5 +94,23 @@ a.back{color:#d0d0d0}
 <article class="card"><h2>متابعة الموردين</h2><div class="pair"><div class="v"><video controls preload="none" playsinline poster="/videos/supplier_followup-long.jpg" src="/videos/supplier_followup-long.mp4" aria-label="متابعة الموردين - النسخة الطويلة · ~90 ث"></video><span class="tag long">النسخة الطويلة · ~90 ث</span></div><div class="v"><video controls preload="none" playsinline poster="/videos/supplier_followup-short.jpg" src="/videos/supplier_followup-short.mp4" aria-label="متابعة الموردين - النسخة القصيرة · ~40 ث"></video><span class="tag short">النسخة القصيرة · ~40 ث</span></div></div></article>
 <article class="card"><h2>صندوق وارد موحّد</h2><div class="pair"><div class="v"><video controls preload="none" playsinline poster="/videos/unified_inbox-long.jpg" src="/videos/unified_inbox-long.mp4" aria-label="صندوق وارد موحّد - النسخة الطويلة · ~90 ث"></video><span class="tag long">النسخة الطويلة · ~90 ث</span></div><div class="v"><video controls preload="none" playsinline poster="/videos/unified_inbox-short.jpg" src="/videos/unified_inbox-short.mp4" aria-label="صندوق وارد موحّد - النسخة القصيرة · ~40 ث"></video><span class="tag short">النسخة القصيرة · ~40 ث</span></div></div></article>
 </div></main>
-<footer>ART · INTELLIGENCE · IMPACT</footer>
+<footer class="site-footer">
+  <div class="container">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+      <span style="width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;"></span>
+      <span style="font-size:0.82rem;color:var(--text);">فن · ذكاء · أثر</span>
+    </div>
+    <div class="eco-links">
+      <a href="/solutions" class="pill-btn" style="font-size:0.78rem;padding:5px 12px;">سُلّم Growth OS</a>
+      <a href="/proof" class="pill-btn" style="font-size:0.78rem;padding:5px 12px;">خزينة الأدلة</a>
+      <a href="/academy" class="pill-btn" style="font-size:0.78rem;padding:5px 12px;">التطبيقات والأكاديمية</a>
+      <a href="/archive" class="pill-btn" style="font-size:0.78rem;padding:5px 12px;">المتحف البصري</a>
+      <a href="/videos/" class="pill-btn" style="font-size:0.78rem;padding:5px 12px;">مكتبة الفيديوهات</a>
+    </div>
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;">
+      <span>© 2026 أحمد عصام رمضان · مؤسس Artelligence · جميع الحقوق محفوظة</span>
+      <a href="/contact" style="color:var(--muted);">تواصل معايا</a>
+    </div>
+  </div>
+</footer>
 </body></html>
