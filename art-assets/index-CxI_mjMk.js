@@ -1309,7 +1309,7 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
       <a href="${I("/videos/")}" class="video-lib-card">
         <span class="vl-cover"><img src="${I("/videos/Automation_Sample-long.jpg")}" alt="" loading="lazy" width="108" height="192" /></span>
         <span class="vl-body">
-          <span class="collection-meta">${t?"مكتبة الفيديوهات · 21 موضوع · 41 فيديو":"Video Library · 21 topics · 41 videos"}</span>
+          <span class="collection-meta">${t?"مكتبة الفيديوهات · 24 موضوع · 49 فيديو":"Video Library · 24 topics · 49 videos"}</span>
           <span class="vl-title">${t?"فيديوهات Artelligence: النظام ونتيجته في دقيقة ونصف":"Artelligence videos: the system and its result in 90 seconds"}</span>
           <span class="vl-desc">${t?"كل موضوع بنسختين: طويلة تشرح النظام، وقصيرة للموبايل.":"Every topic in two cuts: a long one that explains the system, and a short one for mobile."}</span>
           <span class="vl-cta">${t?"افتح المكتبة ←":"Open the library →"}</span>
