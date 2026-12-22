@@ -19,6 +19,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <script>
+  /* Render-first guard: cap every request to the backend so a dead or slow database can never hold the page. */
+  (function () {
+    var HOST = "owlglaqltdniywcprzab.supabase.co";
+    var MS = 8000;
+    var f = window.fetch;
+    if (!f) return;
+    window.fetch = function (input, init) {
+      try {
+        var url = typeof input === "string" ? input : (input && input.url) || "";
+        if (url.indexOf(HOST) !== -1) {
+          init = init || {};
+          if (!init.signal) {
+            if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
+              init.signal = AbortSignal.timeout(MS);
+            } else {
+              var c = new AbortController();
+              setTimeout(function () { c.abort(); }, MS);
+              init.signal = c.signal;
+            }
+          }
+        }
+      } catch (e) {}
+      return f.call(this, input, init);
+    };
+  })();
+  </script>
   <script type="module" crossorigin src="/art-assets/index-CxI_mjMk.js"></script>
   <link rel="stylesheet" crossorigin href="/art-assets/index-vfcb3M4J.css">
 <meta property="og:locale" content="ar_EG" />
