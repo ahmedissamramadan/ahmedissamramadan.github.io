@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هَب Artelligence · كل حاجة في مكان واحد</title>
+<meta name="description" content="هَب Artelligence: العرض التفاعلي لمنظومة الشغل الذكي، قنوات التواصل، المواقع، و سجل الاهتمام. كل لينك شغال و متتبع.">
+<meta property="og:title" content="هَب Artelligence · كل حاجة في مكان واحد">
+<meta property="og:description" content="العرض التفاعلي لمنظومة الشغل الذكي بالذكاء الاصطناعي، القنوات، المواقع، و سجل الاهتمام.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070B14; --panel:rgba(255,255,255,.045); --panel-2:rgba(255,255,255,.07);
+    --line:rgba(255,255,255,.10); --text:#F8FAFC; --muted:#94A3B8;
+    --emerald:#10B981; --sky:#38BDF8; --violet:#8B5CF6;
+    --display:'Noto Kufi Arabic',system-ui,sans-serif; --body:'Noto Sans Arabic',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text); font-family:var(--body);
+    line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .glow{position:fixed;border-radius:9999px;filter:blur(110px);pointer-events:none;z-index:0}
+  .g1{width:420px;height:420px;top:-140px;right:-120px;background:rgba(56,189,248,.20)}
+  .g2{width:460px;height:460px;bottom:-180px;left:-140px;background:rgba(16,185,129,.18)}
+  .g3{width:320px;height:320px;top:38%;left:45%;background:rgba(139,92,246,.12)}
+  header{position:relative;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.4px}
+  .dot{width:9px;height:9px;border-radius:999px;background:var(--emerald);box-shadow:0 0 0 4px rgba(16,185,129,.18)}
+  .nav-links{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:600;color:#CBD5E1}
+  .nav-links a{padding:7px 12px;border-radius:999px;border:1px solid transparent}
+  .nav-links a:hover{border-color:var(--line);background:var(--panel)}
+  main{position:relative;z-index:2}
+  .hero{padding:56px 0 34px;text-align:center}
+  .kicker{display:inline-block;font-size:11px;font-weight:800;letter-spacing:2.4px;color:#6EE7B7;text-transform:uppercase;margin-bottom:16px}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,4.6vw,46px);line-height:1.35;margin:0 0 16px;
+     background:linear-gradient(255deg,#fff 10%,#BAE6FD 55%,#A7F3D0 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{max-width:640px;margin:0 auto 26px;color:#CBD5E1;font-size:15.5px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:14px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:16px;font-weight:700;font-size:14px;font-family:var(--display);transition:transform .15s ease,filter .15s ease}
+  .btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+  .btn-primary{background:linear-gradient(255deg,var(--sky),var(--emerald));color:#04121A;box-shadow:0 14px 34px -16px rgba(16,185,129,.65)}
+  .btn-ghost{background:var(--panel);border:1px solid var(--line);color:#E2E8F0}
+  .btn-wa{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.45);color:#6EE7B7}
+  .hint{font-size:12px;color:var(--muted)}
+  section{padding:34px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+  h2{font-family:var(--display);font-size:20px;font-weight:800;margin:0}
+  .sec-sub{font-size:12.5px;color:var(--muted)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px}
+  .deck-card{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;
+    background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:26px;padding:24px}
+  .deck-card h3{font-family:var(--display);font-size:18px;margin:0 0 6px}
+  .deck-card p{margin:0;color:#CBD5E1;font-size:13.5px;max-width:620px}
+  .pill{display:inline-block;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(56,189,248,.15);color:#7DD3FC;border:1px solid rgba(56,189,248,.3);margin-bottom:10px}
+  .grid{display:grid;gap:12px}
+  .grid-ch{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .grid-site{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+  .item{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 16px;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+  .item:hover{border-color:rgba(16,185,129,.45);background:var(--panel-2);transform:translateY(-1px)}
+  .mark{width:38px;height:38px;flex:0 0 38px;border-radius:12px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:13px;background:rgba(255,255,255,.08);border:1px solid var(--line)}
+  .m-wa{background:rgba(16,185,129,.16);color:#6EE7B7}
+  .m-tg{background:rgba(56,189,248,.16);color:#7DD3FC}
+  .m-li{background:rgba(59,130,246,.18);color:#93C5FD}
+  .m-ig{background:rgba(236,72,153,.16);color:#F9A8D4}
+  .m-x{background:rgba(148,163,184,.16);color:#E2E8F0}
+  .m-fb{background:rgba(37,99,235,.18);color:#BFDBFE}
+  .m-ai{background:rgba(139,92,246,.16);color:#C4B5FD}
+  .item-t{min-width:0}
+  .item-t b{display:block;font-size:13.5px;font-weight:700}
+  .item-t span{display:block;font-size:11.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
+  .arrow{margin-inline-start:auto;color:#64748B;font-size:14px}
+  .item:hover .arrow{color:#6EE7B7}
+  .form-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  .form-card{background:linear-gradient(180deg,rgba(16,185,129,.07),rgba(255,255,255,.02));border:1px solid rgba(16,185,129,.28);border-radius:24px;padding:22px}
+  label{display:block;font-size:12px;font-weight:700;color:#CBD5E1;margin:0 0 6px}
+  input,select{width:100%;padding:11px 13px;border-radius:13px;background:#040912;border:1px solid rgba(255,255,255,.12);color:#F8FAFC;font-family:var(--body);font-size:14px}
+  input:focus,select:focus{outline:none;border-color:rgba(16,185,129,.6)}
+  .field{margin-bottom:12px}
+  .form-note{font-size:11.5px;color:var(--muted);margin-top:10px}
+  #leadStatus{margin-top:10px;font-size:12.5px}
+  ul.bullets{margin:0;padding-inline-start:18px;color:#CBD5E1;font-size:13.5px}
+  ul.bullets li{margin-bottom:8px}
+  footer{position:relative;z-index:2;border-top:1px solid var(--line);margin-top:26px;padding:22px 0 34px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:760px){
+    .form-wrap{grid-template-columns:1fr}
+    .deck-card{grid-template-columns:1fr}
+    .hero{padding:38px 0 24px}
+  }
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="dot"></span> ARTELLIGENCE HUB</div>
+    <nav class="nav-links">
+      <a href="#deck">العرض</a>
+      <a href="#channels">القنوات</a>
+      <a href="#sites">المواقع</a>
+      <a href="#interest">سجل اهتمامك</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div class="kicker">ART · INTELLIGENCE · IMPACT</div>
+      <h1>كل حاجة Artelligence في مكان واحد</h1>
+      <p class="sub">العرض التفاعلي لمنظومة الشغل الذكي، قنوات التواصل، و المواقع. كل لينك هنا شغال و عليه تتبع، و أي تسجيل بيوصلني على طول.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="deck/">افتح العرض التفاعلي ←</a>
+        <a class="btn btn-wa" href="https://wa.me/201008547934?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=hero_wa">كلمني على واتساب</a>
+        <a class="btn btn-ghost" href="#interest">سجل اهتمامك</a>
+      </div>
+      <div class="hint">اتصمم ليكون أول باب تدخل منه: العرض، اللينكات، و الناس اللي سجلت.</div>
+    </section>
+
+    <section id="deck">
+      <div class="deck-card">
+        <div>
+          <span class="pill">عرض تفاعلي · 10 شرايح</span>
+          <h3>منظومة الشغل الذكي بالذكاء الاصطناعي</h3>
+          <p>دليل عملي بيتنقل معاك خطوة بخطوة: أدوات Google المجانية، متصفح ذكي، بناء موقع بـ Lovable و Supabase، مساعد شخصي، و بيئة وكلاء متعددة. فيه فهرس للشرايح، مخطط Workflow تفاعلي، و كل شعار جواه لينك شغال.</p>
+        </div>
+        <a class="btn btn-primary" href="deck/">ابدأ العرض ←</a>
+      </div>
+    </section>
+
+    <section id="channels">
+      <div class="sec-head">
+        <h2>قنواتي</h2>
+        <div class="sec-sub">أي قناة تفتحها من هنا بتوصلني و بتتقاس</div>
+      </div>
+      <div class="grid grid-ch">
+        <a class="item" href="https://wa.me/201008547934?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=wa">
+          <span class="mark m-wa">WA</span>
+          <span class="item-t"><b>واتساب مباشر</b><span>wa.me/201008547934</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://t.me/ahmedissam_personal?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=telegram">
+          <span class="mark m-tg">TG</span>
+          <span class="item-t"><b>تيليجرام</b><span>t.me/ahmedissam_personal</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://www.linkedin.com/in/ahmdesam96?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=linkedin">
+          <span class="mark m-li">in</span>
+          <span class="item-t"><b>لينكدإن</b><span>linkedin.com/in/ahmdesam96</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://www.instagram.com/ahmedissam.personal/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=instagram">
+          <span class="mark m-ig">IG</span>
+          <span class="item-t"><b>إنستجرام</b><span>@ahmedissam.personal</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://x.com/ahmdesam96?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=x">
+          <span class="mark m-x">X</span>
+          <span class="item-t"><b>إكس</b><span>x.com/ahmdesam96</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://www.facebook.com/ahmedissam.personal?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=facebook">
+          <span class="mark m-fb">FB</span>
+          <span class="item-t"><b>فيسبوك</b><span>facebook.com/ahmedissam.personal</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://linkie.bio/ahmedissam.personal?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=linkie">
+          <span class="mark">L</span>
+          <span class="item-t"><b>كل اللينكات</b><span>linkie.bio/ahmedissam.personal</span></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="sites">
+      <div class="sec-head">
+        <h2>المواقع و المشاريع</h2>
+        <div class="sec-sub">كل واحد فيهم شغال و بيفتح على طول</div>
+      </div>
+      <div class="grid grid-site">
+        <a class="item" href="https://ahmedissamramadan.github.io/artelligence/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_artelligence">
+          <span class="mark m-ai">A</span>
+          <span class="item-t"><b>موقع Artelligence</b><span>ahmedissamramadan.github.io/artelligence</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://ahmedissamramadan.github.io/work/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_work">
+          <span class="mark m-ai">W</span>
+          <span class="item-t"><b>صفحة الأعمال</b><span>ahmedissamramadan.github.io/work</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://ahmedissamramadan.github.io/nour/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_nour">
+          <span class="mark m-ai">N</span>
+          <span class="item-t"><b>نور · تعلّم الذكاء الاصطناعي بالمصري</b><span>ahmedissamramadan.github.io/nour</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://ahmedissamramadan.github.io/ai-pyramid/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_pyramid">
+          <span class="mark m-ai">P</span>
+          <span class="item-t"><b>هرم النضج بالذكاء الاصطناعي</b><span>ahmedissamramadan.github.io/ai-pyramid</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://ahmedissamramadan.github.io/ai-business-transformation/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_abti">
+          <span class="mark m-ai">B</span>
+          <span class="item-t"><b>تحويل أعمال الشركات بالذكاء الاصطناعي</b><span>ahmedissamramadan.github.io/ai-business-transformation</span></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="item" href="https://ahmedissamramadan.github.io/Artelligence-OS/?utm_source=artelligence_hub&amp;utm_medium=hub&amp;utm_campaign=ai_workflow_guide&amp;utm_content=site_os">
+          <span class="mark m-ai">OS</span>
+          <span class="item-t"><b>Artelligence OS</b><span>ahmedissamramadan.github.io/Artelligence-OS</span></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="interest">
+      <div class="sec-head">
+        <h2>سجل اهتمامك</h2>
+        <div class="sec-sub">التسجيل بيدخل على HubSpot مباشرة</div>
+      </div>
+      <div class="form-wrap">
+        <div class="form-card">
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="leadName">الاسم</label>
+              <input id="leadName" type="text" placeholder="مثال: سارة احمد" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="leadContact">رقم الواتساب أو الإيميل</label>
+              <input id="leadContact" type="text" placeholder="010... أو email@domain.com" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="leadInterest">أكتر مرحلة شدت اهتمامك دلوقتي؟</label>
+              <select id="leadInterest">
+                <option value="google_free">المرحلة 01: التعلم المجاني و Google Labs</option>
+                <option value="dia_browser">المرحلة 02: Dia Browser للشغل اليومي</option>
+                <option value="lovable_workflow">المرحلة 03: بناء موقع بـ Lovable و Supabase و Instinct</option>
+                <option value="multi_agent">المرحلة 04-05: ربط يمين و بيئة الـ Agents بـ OpenRouter و Glen</option>
+              </select>
+            </div>
+            <button id="leadSubmitBtn" type="submit" class="btn btn-primary" style="width:100%;justify-content:center">سجلني ←</button>
+            <div id="leadStatus" aria-live="polite"></div>
+            <div class="form-note">بياناتك بتوصل على HubSpot (WASL Network) عندي. مفيش أي تخزين في المتصفح و لا تصدير محلي.</div>
+          </form>
+        </div>
+        <div class="card">
+          <h3 style="font-family:var(--display);font-size:15px;margin:0 0 10px">اللي بيوصلني لما تسجل</h3>
+          <ul class="bullets">
+            <li>الاسم و طريقة التواصل، عشان أقدر أرد عليك.</li>
+            <li>المرحلة اللي شدتك، عشان أبعتلك اللي يخصها مش كلام عام.</li>
+            <li>كل ده بيتسجل في HubSpot، و بتقدر تطلب حذفه في أي وقت.</li>
+          </ul>
+          <div class="hint" style="margin-top:12px">لو مش عايز تسجل، ابعت رسالة واتساب على طول و خلاص.</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  <div>Artelligence · 2026 · أنظمة أتمتة للشركات الصغيرة و المصانع</div>
+  <div>هَب Artelligence على ahmedissamramadan.github.io</div>
+</footer>
+
+<script>
+  const HUBSPOT = {
+    endpoint: "https://api-eu1.hsforms.com/submissions/v3/integration/submit/149944822/10a26030-26cf-42bf-b9b4-5332c0312cd0"
+  };
+
+  async function submitToHubSpot({ name, contact, interestLabel, pageName }) {
+    const isEmail = contact.includes("@");
+    const fields = [
+      { name: "firstname", value: name },
+      { name: "ayh_aktr_hajt_btdy_wqtk_fy_alshghl", value: "من هَب Artelligence - المرحلة: " + interestLabel }
+    ];
+    fields.push(isEmail ? { name: "email", value: contact } : { name: "hs_whatsapp_phone_number", value: contact });
+    const res = await fetch(HUBSPOT.endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ fields, context: { pageUri: location.href, pageName: pageName || document.title } })
+    });
+    if (!res.ok) throw new Error("HubSpot HTTP " + res.status);
+    return true;
+  }
+
+  const form = document.getElementById("leadForm");
+  const statusEl = document.getElementById("leadStatus");
+  const btn = document.getElementById("leadSubmitBtn");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const name = document.getElementById("leadName").value.trim();
+    const contact = document.getElementById("leadContact").value.trim();
+    const interestEl = document.getElementById("leadInterest");
+    const interestLabel = interestEl.options[interestEl.selectedIndex].text;
+    if (!name || !contact) {
+      statusEl.style.color = "#FDA4AF";
+      statusEl.textContent = "اكتب الاسم و رقم الواتساب أو الإيميل الأول.";
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = "بنسجل بياناتك...";
+    statusEl.style.color = "#CBD5E1";
+    statusEl.textContent = "لحظة واحدة.";
+    try {
+      await submitToHubSpot({ name, contact, interestLabel, pageName: document.title + " - هَب" });
+      statusEl.style.color = "#6EE7B7";
+      statusEl.textContent = "اتسجلت بنجاح. هرد عليك على طول.";
+      form.reset();
+    } catch (err) {
+      statusEl.style.color = "#FDA4AF";
+      statusEl.textContent = "التسجيل مظبطش. جرب تاني أو كلمني على واتساب 01008547934.";
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "سجلني ←";
+    }
+  });
+</script>
+</body>
+</html>
