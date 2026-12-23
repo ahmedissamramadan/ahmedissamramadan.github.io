@@ -196,3 +196,15 @@
   .proof-actions .pill-btn, .hero-cta-row .pill-btn { max-width: 100%; }
 }
 img, video, svg { max-width: 100%; }
+
+/* ==== Fix pass (Dec 2026): fixed bottom nav must not cover page content ==== */
+@media (max-width: 960px) {
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom, 8px)); }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 40px; }
+  .hero-sub { margin-bottom: 18px; }
+  .hero-cta-row { margin-bottom: 16px; }
+  .hero-portrait-frame { width: 168px; }
+  .hero-portrait-card { gap: 6px; }
+}
