@@ -1,0 +1,28 @@
+name: Services single offer
+
+# Temporary repair workflow. Applies the fixes in .github/site-fix/fix2.py,
+# one commit per fix, then pushes to main so GitHub Pages redeploys.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Apply fixes
+        run: python3 .github/site-fix/fix2.py
+
+      - name: Push commits
+        run: |
+          git log --oneline -5
+          git push origin HEAD:main
