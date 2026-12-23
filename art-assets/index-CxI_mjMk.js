@@ -742,10 +742,6 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
             ${e?"حاجة واحدة بعملها كويس، بسعر واحد. تحت كل تفصيلة: إيه اللي داخل في الشغل، وإيه اللي مش داخل، وإيه اللي بيحصل في العشرة أيام.":"One thing I do well, at one price. Below: what is included, what is not, and what happens in the ten days."}
           </p>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="pill-btn ${be==="egp"?"active":""}" data-currency="egp" type="button">${e?"مصر (ج.م)":"Egypt (EGP)"}</button>
-          <button class="pill-btn ${be==="usd"?"active":""}" data-currency="usd" type="button">${e?"الخليج والتصدير (USD)":"GCC & Export (USD)"}</button>
-        </div>
       </div>
 
       <!-- Single offer -->
