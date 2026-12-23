@@ -736,10 +736,10 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
     <section class="container" style="padding:40px 24px 72px;">
       <div class="section-head" style="margin-bottom:28px;">
         <div>
-          <span class="section-kicker">01 · ${e?"تحوّل الأعمال ومنظومة Growth OS":"ABTI & GROWTH OS ENGINE"}</span>
+          <span class="section-kicker">01 · ${e?"الخدمة والسعر":"SERVICE & PRICE"}</span>
           <h1 class="hero-title" style="margin-bottom:12px;">${e?"اللي بياخد وقتك كل يوم، يشتغل لوحده.":"What Eats Your Time Every Day, Runs on Its Own."}</h1>
           <p class="hero-sub" style="margin-bottom:0;">
-            ${e?"بنينا سُلّماً واحداً واضحاً للشركات المتوسطة والمصانع وشركات التشطيبات في مصر والخليج، وبيبدأ من المشكلة التجارية مش من الأداة.":"One clear ladder built for factories, finishing firms and SMEs in Egypt and the Gulf, and it starts from the commercial bottleneck, not the tool."}
+            ${e?"حاجة واحدة بعملها كويس، بسعر واحد. تحت كل تفصيلة: إيه اللي داخل في الشغل، وإيه اللي مش داخل، وإيه اللي بيحصل في العشرة أيام.":"One thing I do well, at one price. Below: what is included, what is not, and what happens in the ten days."}
           </p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -748,45 +748,25 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
         </div>
       </div>
 
-      <!-- Unified 4-Step Service Ladder -->
-      <div class="offers-grid" style="margin-bottom:44px;">
-        ${s.map((a,o)=>{const l=be==="egp"?a.price_egp_label:a.price_usd_label,c=e?a.deliverables_ar||[]:a.deliverables_en||[],d=o===0||o===2;return`
-            <article class="offer-card ${d?"offer-featured":""}">
-              <div class="collection-meta">${Te(e?a.badge_ar:a.badge_en)}</div>
-              <h2 style="font-size:1.2rem;font-weight:700;margin:6px 0;">${Te(e?a.title_ar:a.title_en)}</h2>
-              <div class="offer-price">${Te(l)}</div>
-              <p style="font-size:0.88rem;color:var(--muted);margin-bottom:14px;">${Te(e?a.subtitle_ar:a.subtitle_en)}</p>
-              <ul class="offer-list">
-                ${c.map(h=>`<li><span>•</span><span>${Te(h)}</span></li>`).join("")}
-              </ul>
-              <div style="margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:8px;">
-                <a href="${o===0?e?"https://wa.me/201008547934?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20Teardown%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D9%8A%2F%D9%85%D9%88%D9%82%D8%B9%D9%8A%3A%20":"https://wa.me/201008547934?text=Hi%20Ahmed%2C%20I%27d%20like%20a%20free%202-min%20teardown%20for%3A%20":"#teardown-box"}" ${o===0?'target="_blank" rel="noopener"':""} class="pill-btn ${d?"active":""}" style="width:100%;justify-content:center;">
-                  ${Te(e?a.cta_ar:a.cta_en)}
-                </a>
-                ${o===2?`<a href="/${t.lang}/proof/" data-nav="/${t.lang}/proof/" class="pill-btn" style="width:100%;justify-content:center;">${e?"شوفه شغال على الهوا ←":"See it running live ->"}</a>`:""}
-              </div>
-            </article>
-          `}).join("")}
-      </div>
-
-      <!-- WhatsApp Lead System -->
+      <!-- Single offer -->
       <div id="whatsapp-system" style="margin-bottom:44px;">
-        <span class="section-kicker">${e?"نظام الواتساب":"WHATSAPP SYSTEM"}</span>
-        <h2 class="section-title" style="margin-bottom:18px;">${e?"نظام واتساب يرد على عملائك ويرتّب طلباتهم":"A WhatsApp system that answers your customers and organizes their requests"}</h2>
+        <span class="section-kicker">${e?"سعر واحد، مكتوب هنا":"ONE PRICE, WRITTEN HERE"}</span>
+        <h2 class="section-title" style="margin-bottom:6px;">${e?"نظام الرد والمتابعة على واتساب":"The WhatsApp reply and follow-up system"}</h2>
+        <p style="font-size:0.88rem;color:var(--muted);margin-bottom:18px;">${e?"مفيش باكدجات، ومفيش سعر تاني على الموقع.":"No packages, and no other price on the site."}</p>
         <div class="offer-card offer-featured">
+          <div class="offer-price">${e?"15,000 جنيه مصري":"EGP 15,000"}</div>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 14px;">${e?"مرة واحدة · تسليم 10 أيام عمل · دعم 30 يوم بعد التسليم":"Once · delivered in 10 working days · 30 days of support included"}</p>
           <ul class="offer-list">
-            ${(e?["يرد فورًا على واتساب شركتك","يسجّل كل طلب","يسلّمه لمستشارك مرتب"]:["Replies instantly on your company's WhatsApp","Logs every request","Hands it to your advisor, organized"]).map(a=>`<li><span>•</span><span>${a}</span></li>`).join("")}
+            ${(e?["بوت رد على واتساب مكتوب بصوتك","سجل العملاء في شيت مربوط بالنظام","تنبيهات وقائمة متابعة","التوثيق والكود بعد آخر قسط","2,000 جنيه شهريًا اختياري بعد أول 30 يوم"]:["A WhatsApp reply bot written in your voice","A customer log in a sheet wired to the system","Alerts and a follow-up list","Documentation and the code after the last instalment","Optional EGP 2,000/month after the first 30 days"]).map(a=>`<li><span>•</span><span>${a}</span></li>`).join("")}
           </ul>
-          <div class="offer-price" style="margin-top:14px;">${e?"15,000 ج.م":"EGP 15,000"}</div>
-          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 6px;">${e?"تأسيس لمرة واحدة.":"One-time setup."}</p>
-          <p style="font-size:0.82rem;color:var(--muted);margin:0 0 6px;">${e?"ده أصغر نظام بنسلّمه. النظام الكامل (كتالوج، محتوى، ومساعد مدرّب على أسعارك) هو الدرجة 2 فوق.":"This is the smallest system we deliver. The full system (catalog, content, and an assistant trained on your prices) is Step 2 above."}</p>
-          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 6px;">${e?"صيانة اختيارية 2,000 ج.م شهريًا، من الشهر التاني.":"Optional maintenance EGP 2,000 per month, from month 2."}</p>
-          <p style="font-size:0.88rem;color:var(--muted);margin:0 0 14px;">${e?"مدة التسليم: 10 أيام.":"Delivery: 10 days."}</p>
-          <div style="margin-top:auto;display:flex;flex-direction:column;gap:8px;">
-            <a href="/whatsapp-lead-bot/" target="_blank" rel="noopener" class="pill-btn active" style="width:100%;justify-content:center;">${e?"جرّب الديمو ←":"Try the demo ->"}</a>
-            <p style="font-size:0.82rem;color:var(--muted);margin:0;">${e?"محاكاة تفاعلية، مش رقم واتساب حقيقي.":"Interactive simulation, not a real WhatsApp number."}</p>
-            <p style="font-size:0.82rem;color:var(--muted);margin:0;">${e?"الردود قواعد مكتوبة بصوت شركتك، مش نموذج لغوي.":"Replies are written rules in your company's voice, not a language model."}</p>
+          <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="https://wa.me/201008547934" target="_blank" rel="noopener" class="pill-btn active">${e?"كلّمني على واتساب":"Message me on WhatsApp"}</a>
+            <a href="/whatsapp-lead-bot/" target="_blank" rel="noopener" class="pill-btn">${e?"جرّب الديمو ←":"Try the demo →"}</a>
           </div>
+        </div>
+        <div class="about-card" style="margin-top:16px;">
+          <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">${e?"أعمال أكبر، بالاتفاق":"Larger work, by agreement"}</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0;">${e?"لو محتاج أكتر من نظام رد: لوحة تحكم، ربط أكتر من قناة (واتساب + ماسنجر + إيميل)، أو نظام مخصص لشغل معيّن. بنكتب النطاق والسعر في مكالمة قبل أي شغل.":"If you need more than a reply system: a dashboard, more than one channel (WhatsApp, Messenger, email), or something custom. Scope and price are written in a call before any work."}</p>
         </div>
       </div>
 
@@ -1275,27 +1255,6 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
         </div>
       </section>
     `:`
-      <!-- 02 · Solutions Ladder Preview -->
-      <section class="section-block container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">01 · ${t?"سُلّم واحد واضح لتحوّل الأعمال":"UNIFIED SERVICE LADDER"}</span>
-            <h2 class="section-title">${t?"من فيديو التشريح المجاني إلى نظام Growth OS المتكامل":"From Free 2-Min Teardown to Full Growth OS"}</h2>
-          </div>
-          <a href="${I("/solutions")}" data-nav="/solutions" class="pill-btn active">${t?"افتح الحاسبة واطلب التشريح":"Open Calculator & Teardown"}</a>
-        </div>
-        <div class="offers-grid">
-          ${(g.servicesOffers||[]).map((a,o)=>`
-            <article class="offer-card ${o===0||o===2?"offer-featured":""}">
-              <div class="collection-meta">${C(t?a.badge_ar:a.badge_en)}</div>
-              <h3 style="font-size:1.08rem;font-weight:700;margin:6px 0;">${C(t?a.title_ar:a.title_en)}</h3>
-              <div class="offer-price" style="font-size:1.1rem;">${C(g.lang==="en"?(t?a.price_egp_label:a.price_usd_label).replace(/\u062c\.\u0645/g,"EGP").replace(/\u0645\u062c\u0627\u0646\S*/g,"Free"):t?a.price_egp_label:a.price_usd_label)}</div>
-              <p style="font-size:0.84rem;color:var(--muted);">${C(t?a.subtitle_ar:a.subtitle_en)}</p>
-            </article>
-          `).join("")}
-        </div>
-      </section>
-
       <!-- 03 · Verified Proof & Client Systems -->
       <section id="client-work" class="section-block container">
         <div class="section-head">
