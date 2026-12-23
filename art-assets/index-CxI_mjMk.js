@@ -739,7 +739,7 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
           <span class="section-kicker">01 · ${e?"تحوّل الأعمال ومنظومة Growth OS":"ABTI & GROWTH OS ENGINE"}</span>
           <h1 class="hero-title" style="margin-bottom:12px;">${e?"اللي بياخد وقتك كل يوم، يشتغل لوحده.":"What Eats Your Time Every Day, Runs on Its Own."}</h1>
           <p class="hero-sub" style="margin-bottom:0;">
-            ${e?"73% من مشاريع الذكاء الاصطناعي تفشل لأنها تبدأ بالأداة لا بالمشكلة التجارية. بنينا سُلّماً واحداً واضحاً للشركات المتوسطة والمصانع وشركات التشطيبات في مصر والخليج.":"73% of AI initiatives fail because they start with tools instead of commercial bottlenecks. One clear 4-step ladder built for factories, finishing firms, and SMEs in Egypt & GCC."}
+            ${e?"بنينا سُلّماً واحداً واضحاً للشركات المتوسطة والمصانع وشركات التشطيبات في مصر والخليج، وبيبدأ من المشكلة التجارية مش من الأداة.":"One clear ladder built for factories, finishing firms and SMEs in Egypt and the Gulf, and it starts from the commercial bottleneck, not the tool."}
           </p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -805,56 +805,8 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
         </div>
       </div>
 
-      <!-- Interactive Lost-Lead Calculator + Free 2-Min Teardown Form -->
-      <div id="teardown-box" class="contact-grid" style="margin-bottom:44px;align-items:stretch;">
-        <div class="about-card" style="display:flex;flex-direction:column;justify-content:space-between;">
-          <div>
-            <span class="section-kicker">${e?"حاسبة شفافة بدون أرقام مختلقة":"TRANSPARENT REVENUE-LEAK CALCULATOR"}</span>
-            <h2 style="font-size:1.3rem;font-weight:700;margin-bottom:8px;">
-              ${e?"احسب تكلفة الاستفسارات التي يتأخر الرد عليها":"Calculate the Cost of Delayed Inquiry Replies"}
-            </h2>
-            <p style="font-size:0.86rem;color:var(--muted);margin-bottom:18px;">
-              ${e?"من أين جاءت الأرقام؟ تحسب هذه المعادلة مباشرة من أرقام شركتك الفعلية: الاستفسارات الليلية أو المتأخرة أسبوعياً × نسبة الاسترداد عند الرد في ثوانٍ × متوسط قيمة الطلب.":"Where do these numbers come from? Computed strictly from your own inputs: weekly delayed/after-hours inquiries x instant-reply recovery rate x average order value."}
-            </p>
-
-            <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px;">
-              <label style="font-size:0.85rem;">
-                <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
-                  <span>${e?"استفسارات أسبوعية يتأخر الرد عليها (ليلاً / جمعة / ضغط):":"Weekly delayed or after-hours inquiries:"}</span>
-                  <strong style="font-family:var(--font-mono);">${Lt}</strong>
-                </div>
-                <input id="calc-missed" type="range" min="2" max="80" value="${Lt}" style="width:100%;" />
-              </label>
-
-              <label style="font-size:0.85rem;">
-                <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
-                  <span>${e?`متوسط قيمة الطلب أو التعاقد (${be==="egp"?"ج.م":"USD"}):`:`Average order / contract value (${be.toUpperCase()}):`}</span>
-                  <strong style="font-family:var(--font-mono);">${ot.toLocaleString()}</strong>
-                </div>
-                <input id="calc-val" type="number" min="100" step="500" value="${ot}" class="input" />
-              </label>
-
-              <label style="font-size:0.85rem;">
-                <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
-                  <span>${e?"نسبة الطلبات المستردة بالرد الفوري المنظم:":"Conservative conversion rate on rescued leads:"}</span>
-                  <strong style="font-family:var(--font-mono);">${Nt}%</strong>
-                </div>
-                <input id="calc-pct" type="range" min="5" max="60" value="${Nt}" style="width:100%;" />
-              </label>
-            </div>
-          </div>
-
-          <div class="calc-result-box">
-            <div style="font-size:0.8rem;color:var(--muted);">${e?"فرص شهرية قابلة للاسترداد قبل نهاية الشهر الأول:":"Estimated monthly recoverable revenue:"}</div>
-            <div style="font-size:1.85rem;font-weight:700;font-family:var(--font-mono);margin:4px 0;">
-              ${n.toLocaleString()} ${be==="egp"?e?"ج.م / شهرياً":"EGP / mo":"USD / mo"}
-            </div>
-            <div style="font-size:0.8rem;color:var(--muted);">
-              ${e?`يعادل تقريباً ${r} طلبات شهرية كانت تضيع بسبب تأخر الرد أو غياب الكتالوج الواضح.`:`Approx. ${r} monthly orders rescued via instant 24/7 catalog qualification.`}
-            </div>
-          </div>
-        </div>
-
+      <!-- Free 2-Min Teardown Form -->
+      <div id="teardown-box" class="contact-grid" style="margin-bottom:44px;align-items:stretch;grid-template-columns:1fr;">
         <!-- 2-Minute Teardown Request Engine -->
         <div class="about-card">
           <span class="section-kicker">${e?"ماكينة التشريح المجاني · خلال 24 ساعة":"FREE 2-MINUTE TEARDOWN ENGINE"}</span>
