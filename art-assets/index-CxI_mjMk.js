@@ -1092,7 +1092,6 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
           <a href="${I("/solutions")}" data-nav="/solutions" class="nav-link ${t==="solutions"?"active":""}">${R("navSolutions")}</a>
           <a href="${I("/proof")}" data-nav="/proof" class="nav-link ${t==="cases"?"active":""}">${R("navProof")}</a>
           <a href="${I("/archive")}" data-nav="/archive" class="nav-link ${t==="archive"||t==="collection"?"active":""}">${R("navArchive")}</a>
-          <a href="${I("/lab")}" data-nav="/lab" class="nav-link ${t==="game"?"active":""}">${R("navLab")}</a>
           <details class="more-menu">
             <summary class="nav-link">${R("more")} <span class="more-caret" aria-hidden="true">⌄</span></summary>
             <div class="more-menu-list">
@@ -1111,7 +1110,7 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
     </header>
   `}function ll(){const t=g.route.page,e=g.lang==="ar";return`
     <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
-      ${[{route:"/",active:t==="home",icon:"060_home.svg",ar:"الرئيسية",en:"Home"},{route:"/solutions",active:t==="solutions",icon:"013_automation.svg",ar:"الحلول",en:"Solutions"},{route:"/proof",active:t==="cases",icon:"017_work.svg",ar:"الأدلة",en:"Proof"},{route:"/archive",active:t==="archive"||t==="collection",icon:"014_creative.svg",ar:"المتحف",en:"Archive"},{route:"/lab",active:t==="game",icon:"039_agents.svg",ar:"المختبر",en:"Lab"}].map(s=>`
+      ${[{route:"/",active:t==="home",icon:"060_home.svg",ar:"الرئيسية",en:"Home"},{route:"/solutions",active:t==="solutions",icon:"013_automation.svg",ar:"الحلول",en:"Solutions"},{route:"/proof",active:t==="cases",icon:"017_work.svg",ar:"الأدلة",en:"Proof"},{route:"/archive",active:t==="archive"||t==="collection",icon:"014_creative.svg",ar:"المتحف",en:"Archive"}].map(s=>`
         <a href="${I(s.route)}" data-nav="${s.route}" class="mob-nav-item ${s.active?"active":""}">
           ${zt(s.icon,"art-ico")}
           <span>${e?s.ar:s.en}</span>
@@ -1379,27 +1378,6 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
               <p style="font-size:0.87rem;color:var(--muted);">${C(t?a.body_ar:a.body_en)}</p>
             </article>
           `).join("")}
-        </div>
-      </section>
-
-      <!-- 07 · Interactive Lab Banner -->
-      <section class="section-block container">
-        <div class="game-banner">
-          <div style="flex:1;min-width:260px;">
-            <span class="section-kicker">04 · ${t?"المختبر التفاعلي":"INTERACTIVE LAB"}</span>
-            <h2 class="section-title" style="margin-bottom:10px;">${t?"تحدي «إنسان أم آلة؟» + فحص جاهزية شركتك للأتمتة":"Human or AI? Challenge + 2-Min SME Readiness Check"}</h2>
-            <p style="color:var(--muted);margin-bottom:18px;max-width:560px;">
-              ${t?"اختبر عينك في 10 جولات بين تصوير الكاميرا والذكاء الاصطناعي، أو افحص جاهزية نظام مبيعات شركتك في دقيقتين.":"Test your eye across 10 camera vs. AI rounds, or diagnose your company sales readiness in 2 minutes."}
-            </p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;">
-              <a href="${I("/lab")}" data-nav="/lab" class="pill-btn active">${t?"ادخل المختبر التفاعلي":"Enter Interactive Lab"}</a>
-              <a href="${I("/archive")}" data-nav="/archive" class="pill-btn">${t?"استعرض المتحف البصري الكامل":"Explore Full Visual Archive"}</a>
-            </div>
-          </div>
-          <div style="display:flex;gap:12px;">
-            ${n?`<img src="${C(Ke(n,"480"))}" alt="" style="width:116px;height:146px;object-fit:cover;border-radius:12px;border:1px solid var(--border);" loading="lazy" />`:""}
-            ${i?`<img src="${C(Ke(i,"480"))}" alt="" style="width:116px;height:146px;object-fit:cover;border-radius:12px;border:1px solid var(--border);" loading="lazy" />`:""}
-          </div>
         </div>
       </section>
 
