@@ -1,0 +1,21 @@
+name: site-fix-7
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply copy fixes and remove build helpers
+        run: |
+          echo "aW1wb3J0IHBhdGhsaWIKCmZvciBuYW1lIGluIFsnYXJ0LWFzc2V0cy9pbmRleC1DeElfbWpNay5qcycsICdhcnQtYXNzZXRzL2luZGV4LUN4SV9tak1rICgyKS5qcyddOgogICAgcCA9IHBhdGhsaWIuUGF0aChuYW1lKQogICAgaWYgbm90IHAuZXhpc3RzKCk6CiAgICAgICAgcHJpbnQoJ21pc3NpbmcnLCBuYW1lKTsgY29udGludWUKICAgIHMgPSBwLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKTsgbyA9IHMKICAgIHMgPSBzLnJlcGxhY2UoCiAgICAgICAgJyR7dD8i2YXYqNin2K/YpiDYp9mE2LnZhdmE2Iwg2KfZhNiq2YHZg9mK2YMg2KfZhNio2LnYr9mK2Iwg2YfYsdmFINin2YTZhti22Kwg2YHZiiDYp9mE2LDZg9in2KEg2KfZhNin2LXYt9mG2KfYudmK2Iwg2YjYp9mE2KrYsdmD2YrYsiDYp9mE2K3Yp9mE2Yog2YXYqtiy2KfZhdmG2Kkg2YXYqNin2LTYsdipINmF2Lkg2YLYp9i52K/YqSDYp9mE2KjZitin2YbYp9iqLiI6Ik9wZXJhdGluZyBwcmluY2lwbGVzLCBwb3N0LW1vcnRlbSBza2lsbCBlbmdpbmVlcmluZywgdGhlIEFJIE1hdHVyaXR5IFB5cmFtaWQsIGFuZCBsaXZlIGZvY3VzIHN5bmNlZCBmcm9tIFN1cGFiYXNlLiJ9JywKICAgICAgICAnJHt0PyLZhdio2KfYr9imINin2YTYudmF2YTYjCDYp9mE2KrZgdmD2YrZgyDYp9mE2KjYudiv2YrYjCDZiNmH2LHZhSDYp9mE2YbYttisINmB2Yog2KfZhNiw2YPYp9ihINin2YTYp9i12LfZhtin2LnZii4iOiJPcGVyYXRpbmcgcHJpbmNpcGxlcywgcG9zdC1tb3J0ZW0gc2tpbGwgZW5naW5lZXJpbmcsIGFuZCB0aGUgQUkgTWF0dXJpdHkgUHlyYW1pZC4ifScpCiAgICBzID0gcy5yZXBsYWNlKAogICAgICAgICciU3RydWN0dXJlZCBhY3Jvc3MgQ2xpZW50IFN5c3RlbXMsIFBlcnNvbmFsIENhbWVyYSAmIEFJIEV4cGxvcmF0aW9ucywgVmlzdWFsIFBzeWNob2xvZ3ksIGFuZCB0aGUgMjE2LUljb24gR2VvbWV0cmljIExhYi4iJywKICAgICAgICAnIlRoZSBFbmdsaXNoIGNhdGFsb2d1ZSBpcyBzdGlsbCBiZWluZyBwcmVwYXJlZC4gVGhlIGZ1bGwgYXJjaGl2ZSBpcyBpbiBBcmFiaWMuIicpCiAgICBpZiBzICE9IG86CiAgICAgICAgcC53cml0ZV90ZXh0KHMsIGVuY29kaW5nPSd1dGYtOCcpOyBwcmludCgncGF0Y2hlZCcsIG5hbWUpCiAgICBlbHNlOgogICAgICAgIHByaW50KCd1bmNoYW5nZWQnLCBuYW1lKQoKZm9yIHdmIGluIFsnc2l0ZS1maXgtNC55bWwnLCAnc2l0ZS1maXgtNS55bWwnLCAnc2l0ZS1maXgtNi55bWwnLCAnc2l0ZS1maXgtNy55bWwnXToKICAgIGYgPSBwYXRobGliLlBhdGgoJy5naXRodWIvd29ya2Zsb3dzJykgLyB3ZgogICAgaWYgZi5leGlzdHMoKToKICAgICAgICBmLnVubGluaygpOyBwcmludCgnZGVsZXRlZCcsIGYpCg==" | base64 -d > /tmp/fix.py
+          python3 /tmp/fix.py
+      - name: Commit
+        run: |
+          git config user.name "site-fix"
+          git config user.email "site-fix@users.noreply.github.com"
+          git add -A
+          git commit -m "Drop the database promise on the mind page, note the English archive state, remove the fix workflows" || echo "no changes"
+          git push
