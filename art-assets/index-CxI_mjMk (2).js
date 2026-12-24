@@ -1241,14 +1241,8 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
           </div>
         </div>
         <div class="about-card">
-          <h3 style="font-size:1.1rem;margin-bottom:12px;">${t?"رسالة فورية إلى مركز القيادة":"Instant Message to Command Studio"}</h3>
-          <form id="inquiry-form" style="display:flex;flex-direction:column;gap:10px;">
-            <input id="inq-name" class="input" type="text" placeholder="${t?"الاسم الكريم":"Your Name"}" required />
-            <input id="inq-contact" class="input" type="text" placeholder="${t?"رقم الواتساب أو البريد الإلكتروني":"WhatsApp or Email"}" required />
-            <textarea id="inq-msg" class="input" rows="3" placeholder="${t?"ما النظام الذي تود بناءه أو المشكلة اليومية التي تريد حلها؟":"What daily bottleneck or system would you like to solve?"}" required></textarea>
-            <button class="pill-btn active" type="submit" style="justify-content:center;">${t?"إرسال الرسالة الآن":"Send Direct Message"}</button>
-            ${g.inquiryStatus?`<div style="font-size:0.85rem;color:#10B981;font-weight:600;">${C(g.inquiryStatus)}</div>`:""}
-          </form>
+          <h3 style="font-size:1.1rem;margin-bottom:12px;">${t?"تواصل مباشر على واتساب":"Direct WhatsApp"}</h3>
+          <a class="pill-btn active" href="https://wa.me/201008547934" target="_blank" rel="noopener" style="justify-content:center;display:flex;">${t?"كلّمني على واتساب":"Message me on WhatsApp"}</a>
         </div>
       </div>
     </section>
