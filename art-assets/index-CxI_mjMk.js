@@ -1290,7 +1290,7 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
     <section class="container" style="padding:40px 24px 72px;">
       <span class="section-kicker">01 · ${t?"المتحف البصري ومختبر الهوية":"ARTELLIGENCE VISUAL ARCHIVE & ICON LAB"}</span>
       <h1 class="hero-title">${t?"الهويات التجارية، الفوتوغرافيا، ولوحات الإنسان والآلة":"Client Identities, Curated Photography & AI Plates"}</h1>
-      <p class="hero-sub">${t?"مقسمة بوضوح بين أعمال العملاء، الاستكشافات البصرية والفوتوغرافية، السلاسل النفسية، ونظام الـ 216 أيقونة الهندسية.":"Structured across Client Systems, Personal Camera & AI Explorations, Visual Psychology, and the 216-Icon Geometric Lab."}</p>
+      <p class="hero-sub">${t?"مقسمة بوضوح بين أعمال العملاء، الاستكشافات البصرية والفوتوغرافية، السلاسل النفسية، ونظام الـ 216 أيقونة الهندسية.":"The English catalogue is still being prepared. The full archive is in Arabic."}</p>
 
       <div class="archive-tools">
         <input id="archive-search" class="input" type="search" placeholder="${t?"ابحث في الأعمال والمجموعات البصرية...":"Search visual works and collections..."}" value="${C(g.searchQuery)}" />
@@ -1326,7 +1326,7 @@ ${$}`}class M extends Error{constructor({message:e,code:s,cause:r,name:n}){var i
     <section class="container" style="padding:40px 24px 64px;">
       <span class="section-kicker">01 · ${t?"العقل الحي والهرم المعرفي":"INSIDE MY MIND & AI MATURITY PYRAMID"}</span>
       <h1 class="hero-title">${t?"داخل عقلي ومنظومة تفكير Artelligence":"Inside My Mind & Artelligence Operating Philosophy"}</h1>
-      <p class="hero-sub">${t?"مبادئ العمل، التفكيك البعدي، هرم النضج في الذكاء الاصطناعي، والتركيز الحالي متزامنة مباشرة مع قاعدة البيانات.":"Operating principles, post-mortem skill engineering, the AI Maturity Pyramid, and live focus synced from Supabase."}</p>
+      <p class="hero-sub">${t?"مبادئ العمل، التفكيك البعدي، وهرم النضج في الذكاء الاصطناعي.":"Operating principles, post-mortem skill engineering, and the AI Maturity Pyramid."}</p>
 
       <div class="mind-grid" style="margin-bottom:36px;">
         ${g.mindNotes.map(s=>`
