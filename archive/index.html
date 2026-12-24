@@ -145,7 +145,7 @@ fetch('/dna/icons-catalog.json').then(function(r){return r.json()}).then(functio
   var g=document.getElementById('icons'); if(!g) return;
   var list=(d.icons||d||[]).map(function(i){return typeof i==='string'?i:(i.file||i.name||i.id)}).filter(Boolean);
   g.innerHTML=list.slice(0,216).map(function(f){
-    return '<img src="/dna/icons/'+f+'" alt="" loading="lazy" />';
+    return '<img src="'+(f.charAt(0)==='/'?f:'/dna/icons/'+f)+'" alt="" loading="lazy" />';
   }).join('');
 }).catch(function(){});
 </script>
