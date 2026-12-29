@@ -1,0 +1,37 @@
+# Artelligence · فن · ذكاء · أثر
+
+> Artelligence علامة مصرية متخصصة في بناء أنظمة أتمتة الأعمال ودمج الذكاء الاصطناعي للشركات الصغيرة والمصانع وشركات التشطيب، بوعد عملي واحد: «اللي بياخد وقتك كل يوم، يشتغل لوحده.» أسسها أحمد عصام رمضان.
+
+## Founder
+- Name: أحمد عصام رمضان (Ahmed Issam Ramadan)
+- Role: مؤسس Artelligence ومطوّر أنظمة أتمتة أعمال ودمج ذكاء اصطناعي
+- Location: Egypt (AR / EN)
+- Contact (WhatsApp): https://wa.me/201501656010
+- Profiles:
+  - Website: https://ahmedissamramadan.github.io/
+  - GitHub: https://github.com/ahmedissamramadan
+  - LinkedIn: https://www.linkedin.com/in/ahmedissamramadan/
+  - Instagram: https://www.instagram.com/ahmedissamramadan/
+  - YouTube: https://www.youtube.com/@ahmedissamramadan
+
+## Free Interactive Product
+- [خريطة وقتك (اختبار مجاني: وقتك بيروح فين؟)](https://ahmedissamramadan.github.io/ai-discovery-survey/): أداة مجانية من Artelligence صمّمها أحمد عصام رمضان. 4 أسئلة في أقل من دقيقة ومن غير تسجيل، بتحدد المهام اللي بتاخد وقتك أكتر حاجة وتقترح تجربة ذكاء اصطناعي عملية وبرومبت ChatGPT مخصص لشغلك تبدأ بيه الأسبوع ده.
+
+## Core Automation Services (For SMEs & Factories)
+- [رد آلي واتساب](https://ahmedissamramadan.github.io/services/whatsapp-auto-reply/): أتمتة الرد على رسائل العملاء والاستفسارات المتكررة عبر WhatsApp Business API.
+- [أتمتة التقارير وGoogle Sheets](https://ahmedissamramadan.github.io/services/reports-google-sheets/): تحويل الجداول والتقارير اليومية المتكررة إلى تقارير تلقائية بدون إدخال يدوي.
+- [متابعة العملاء CRM](https://ahmedissamramadan.github.io/services/crm-follow-up/): تنظيم الاجتماعات، تلخيص الملاحظات، ومتابعة عروض الأسعار والعملاء تلقائياً.
+- [أتمتة المحتوى والسوشيال](https://ahmedissamramadan.github.io/services/content-social-automation/): بناء أنظمة عملية لإنتاج ونشر المحتوى التسويقي للشركات.
+
+## Trust, Privacy & Original Data
+- [الأسئلة الشائعة](https://ahmedissamramadan.github.io/faq/): إجابات مباشرة عن الأتمتة وخريطة وقتك.
+- [سياسة الخصوصية](https://ahmedissamramadan.github.io/privacy/): سياسة خصوصية واضحة بالعربية وحق طلب المسح في أي وقت.
+- [مؤشر وقت المصريين مع الـ AI](https://ahmedissamramadan.github.io/time-index/): صفحة التقرير الدوري للإجابات المجمّعة (بدون بيانات شخصية) من خريطة وقتك.
+
+## Key Pages
+- [الموقع الرئيسي (العربية)](https://ahmedissamramadan.github.io/): نظرة عامة على الأنظمة المنفّذة، خدمات الأتمتة، ودراسات الحالة.
+- [Main Site (English)](https://ahmedissamramadan.github.io/en/): English overview of Artelligence automation systems and case studies.
+- [الحلول والخدمات](https://ahmedissamramadan.github.io/solutions/): سُلّم حلول الأتمتة للشركات والمصانع.
+- [الأدلة ودراسات الحالة](https://ahmedissamramadan.github.io/proof/): مشاريع وأنظمة فعلية موثقة.
+- [التواصل المباشر](https://ahmedissamramadan.github.io/contact/): قنوات التواصل وطلب تحليل عملي لشركتك.
+- [Design Tokens](https://ahmedissamramadan.github.io/dna/tokens.css): ملف المتغيرات البصرية الموحّد لطبقتي الاكتشاف والثقة في Artelligence.

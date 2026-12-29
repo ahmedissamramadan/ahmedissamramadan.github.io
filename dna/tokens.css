@@ -1,4 +1,4 @@
-/* Self-Hosted IBM Plex Sans Arabic (400, 500, 600, 700) — instant fallback for Alexandria */
+/* Self-Hosted IBM Plex Sans Arabic (400, 500, 600, 700) - instant fallback for Alexandria */
 @font-face {
   font-family: "IBM Plex Sans Arabic";
   font-style: normal;
@@ -63,7 +63,7 @@
 }
 
 /* ==========================================================================
-   Artelligence Unified Design System v3.0 — Editorial Violet Liquid Glass
+   Artelligence Unified Design System v3.0 - Editorial Violet Liquid Glass
    Shared identity across ahmedissamramadan.github.io & ai-discovery-survey
    ========================================================================== */
 :root {
@@ -457,7 +457,7 @@ html body #theme-toggle svg {
   display: block;
 }
 
-/* Hero Portrait Card — Editorial Violet + Warm Gold Aura */
+/* Hero Portrait Card - Editorial Violet + Warm Gold Aura */
 html body .hero-portrait-card {
   padding: 18px 18px 20px;
 }
@@ -548,4 +548,50 @@ html body .site-footer {
     border: 1px solid CanvasText;
     box-shadow: none;
   }
+}
+
+
+/* ==========================================================================
+   Canonical Brand Alias Tokens (Directive v3.0)
+   Maps exact extracted palette values for both layers:
+     - Discovery Layer (Dark / Survey): data-layer="discovery"
+     - Trust Layer (Light / Main Site): data-layer="trust"
+   ========================================================================== */
+:root {
+  --violet-core: #7C3AED;
+  --lavender-active: #A78BFA;
+  --ink-bg: #0A0612;
+  --ivory-text: #F6F3FC;
+  --mauve-muted: #A59DB8;
+  --amber-glow: #E0A96D;
+  --peach-glow: #FDBA8C;
+  --radius-panel: 30px;
+  --radius-pill: 9999px;
+}
+
+html[data-layer="discovery"] {
+  color-scheme: dark;
+  --bg: var(--ink-bg);
+  --text: var(--ivory-text);
+  --muted: var(--mauve-muted);
+  --accent: var(--lavender-active);
+  --btn-primary-bg: var(--ivory-text);
+  --btn-primary-fg: var(--ink-bg);
+  --secondary-glow: var(--amber-glow);
+}
+
+html[data-layer="trust"] {
+  color-scheme: light;
+  --bg: #F7F5FF;
+  --surface: #FFFFFF;
+  --surface-2: #EFEAFF;
+  --border: #DDD6FE;
+  --text: #120E24;
+  --muted: #5B5470;
+  --accent: var(--violet-core);
+  --accent-ink: #FFFFFF;
+  --accent-soft: rgba(124, 58, 237, 0.10);
+  --btn-primary-bg: var(--violet-core);
+  --btn-primary-fg: #FFFFFF;
+  --secondary-glow: var(--peach-glow);
 }
