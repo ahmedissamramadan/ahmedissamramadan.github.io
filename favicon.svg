@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
-  <circle cx="540" cy="540" r="540" fill="#0A0A0A"/>
-  <circle cx="385" cy="605" r="76" fill="#FFFFFF"/>
-  <path d="M535 320 C543 305 558 305 566 320 L748 672 C765 702 790 718 825 722 L665 722 C622 722 595 700 574 660 L465 450 C456 433 456 416 466 398 Z" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="art-bg" cx="72%" cy="22%" r="76%">
+      <stop offset="0%" stop-color="#211240"/>
+      <stop offset="55%" stop-color="#0E081B"/>
+      <stop offset="100%" stop-color="#0A0612"/>
+    </radialGradient>
+  </defs>
+  <circle cx="540" cy="540" r="540" fill="url(#art-bg)"/>
+  <circle cx="385" cy="605" r="76" fill="#A78BFA"/>
+  <path d="M535 320 C543 305 558 305 566 320 L748 672 C765 702 790 718 825 722 L665 722 C622 722 595 700 574 660 L465 450 C456 433 456 416 466 398 Z" fill="#F6F3FC"/>
 </svg>

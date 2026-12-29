@@ -1,4 +1,4 @@
-const CACHE_NAME = 'artelligence-unified-v2';
+const CACHE_NAME = 'artelligence-unified-v3';
 const CORE_ASSETS = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest', '/dna/tokens.css'];
 
 self.addEventListener('install', (event) => {
